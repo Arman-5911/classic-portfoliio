@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.jpg" type="image/x-icon" style="border-radius:100%;">
+  </head>
+  <body>
+    <div class="background"> 
+
+      <header>
+        <!-- <div class="logo"><img src="https://i.pinimg.com/736x/44/4f/9e/444f9ec2ac9ebccfeacadcf916077f7f.jpg" alt="pfp" width="80"></div> -->
+        <nav class="navbar">
+          <ul class="tabs">
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skill">Skill</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main class="content">
+        <aside class="hero-section" id="Home">
+          <div class="pfp">
+            <figure>
+              <img
+              src="https://i.pinimg.com/736x/44/4f/9e/444f9ec2ac9ebccfeacadcf916077f7f.jpg"
+              alt="pfp"
+              />
+            </figure>
+          </div>
+          <div class="hero-content">
+            <h1 class="name" title="Armandeep Singh">Armandeep Singh</h1>
+            <p class="title">Fullstack Softwere Developer</p>
+          </div>
+          <!-- contact links -->
+          <div class="links">
+            <a href="#" style="width: 50"
+            ><i class="fa-brands fa-github" id="github"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin-in" id="linkedin"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram" id="insta"></i></a>
+              <!-- <a href="https://portfolio-karl.vercel.app/" target="_blank"><i class="fa-solid fa-circle-user"></i></a> -->
+            </div>
+          </aside>
+          
+          <!-- about me -->
+          
+          <section class="about-me" id="about">
+            <div class="about-head">
+              <h2>About Me</h2>
+            </div>
+            <div class="about-content">
+              <p>
+                Hi, I'm Arman, a Computer Science and Engineering student with a
+                passion for building modern, user-friendly web applications and
+                continuously improving my technical skills. I specialise in
+                <strong>Full-Stack Web Development</strong>, creating responsive and
+                scalable websites using modern technologies. Alongside development,
+                I enjoy exploring Data Structures & Algorithms, Linux, and emerging
+                technologies to strengthen my problem-solving abilities. Beyond
+                coding, I'm interested in trading, learning new technologies, and
+                taking on projects that challenge me to think creatively. I believe
+                in writing clean, maintainable code and constantly improving through
+                hands-on experience. My goal is to become a skilled software
+                engineer, contribute to impactful products, and keep learning every
+                day. I'm always open to collaborating on exciting projects and
+                connecting with like-minded developers.
+              </p>
+            </div>
+          </section>
+          
+          <!-- skills  -->
+          
+          <section class="skills" id="skill">
+            <div class="skills-head">
+              <h2>Skills</h2>
+            </div>
+            <div class="skills-content">
+              <ul>
+                <li>
+                <i class="fa-brands fa-html5" style="color: red;"></i>
+                </li>
+                <li><i class="fa-brands fa-css3" style="color: skyblue;"></i></li>
+                <li><i class="fa-brands fa-js" style="color: yellow;"></i></li>
+                <li><i class="fa-brands fa-react" style="color: aqua;"></i></li>
+                <li><i class="fa-brands fa-node-js" style="color: green;"></i></li>
+                <li><i class="fa-brands fa-mdb" style="color: lightgreen;"></i></li>
+                <li><i class="fa-brands fa-git-alt" style="color: #f1502f;"></i></li>
+                <li><i class="fa-brands fa-github" style="color: gray;"></i></li>
+                <!-- <li></li> -->
+                <!-- <li><img src="" alt=""></li> -->
+              </ul>
+            </div>
+      </section>
+      <!-- education -->
+      
+      <section id="education" class="education">
+  <div class="container">
+    <h2 class="section-title">Education</h2>
+
+    <div class="education-card">
+      <span class="year">2025 - Present</span>
+
+      <h3>Bachelor of Technology (B.Tech)</h3>
+
+      <h4>Computer Science & Engineering (CSE)</h4>
+
+      <p class="college">
+        Baba Farid Group of Institution
+      </p>
+
+      <p class="description">
+        Currently pursuing a Bachelor's degree in Computer Science and Engineering.
+        Focused on Web Development, Data Structures & Algorithms, Object-Oriented
+        Programming, and Database Management Systems.
+      </p>
+    </div>
+
+    <div class="education-card">
+      <span class="year">2023 - 2025</span>
+
+      <h3>Senior Secondary (12th)</h3>
+
+      <p class="college">
+        Polkaji Sikshan Sansthan
+      </p>
+    </div>
+
+    <div class="education-card">
+      <span class="year">2021 - 2023</span>
+
+      <h3>Secondary (10th)</h3>
+
+      <p class="college">
+        Govt sen sec school
+      </p>
+    </div>
+
+  </div>
+</section>
+      <section class="contact" id="contact">
+    <h2 class="contact-head">Contact Me</h2>
+
+   <form class="contact-form" id="contact-form">
+    <div class="input-box">
+        <label for="name">Name<sup>*</sup></label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+    </div>
+
+    <div class="input-box">
+        <label for="email">Email<sup>*</sup></label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+    </div>
+
+    <div class="input-box">
+        <label for="msg">Message</label>
+        <textarea id="msg" name="message" rows="6" placeholder="Write your message..."></textarea>
+    </div>
+
+    <button type="submit">Send Message</button>
+</form>
+</section>
+      </main>
+      <footer>
+        copright 2026 desigend by Armandeep Singh
+      </footer>
+  </div>
+  </body>
+  <script src="main.js"></script>
+  </html>
+  
